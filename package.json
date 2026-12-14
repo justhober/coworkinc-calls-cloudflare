@@ -1,6 +1,6 @@
 {
 	"name": "@mailflare/plugin-calls-cloudflare",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"private": true,
 	"type": "module",
 	"exports": {
@@ -22,7 +22,7 @@
 			"env",
 			"http"
 		],
-		"repository": "coworkinc/plugin-calls-cloudflare"
+		"repository": "justhober/coworkinc-calls-cloudflare"
 	},
 	"dependencies": {
 		"@mailflare/plugin-sdk": "*",
