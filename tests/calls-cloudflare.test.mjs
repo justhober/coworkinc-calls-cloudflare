@@ -11,11 +11,11 @@ after(() => rmSync(directory, { recursive: true, force: true }));
 await build({
 	stdin: {
 		contents: `
-			export * as config from "./external/calls-cloudflare/src/config.ts";
-			export { default as provider } from "./external/calls-cloudflare/src/video.ts";
-			export { default as plugin } from "./external/calls-cloudflare/src/index.ts";
-			export * as link from "./external/calls-cloudflare/src/link.ts";
-			export * as grid from "./external/calls-cloudflare/src/grid.ts";
+			export * as config from "./packages/plugin-calls-cloudflare/src/config.ts";
+			export { default as provider } from "./packages/plugin-calls-cloudflare/src/video.ts";
+			export { default as plugin } from "./packages/plugin-calls-cloudflare/src/index.ts";
+			export * as link from "./packages/plugin-calls-cloudflare/src/link.ts";
+			export * as grid from "./packages/plugin-calls-cloudflare/src/grid.ts";
 			export { getGuestCallHeaders, getSecurityHeaders } from "./src/lib/security/headers.ts";
 		`,
 		resolveDir: root,
